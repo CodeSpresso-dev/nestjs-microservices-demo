@@ -87,12 +87,10 @@ Check out a few resources that may come in handy when working with NestJS:
 
 Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
 
-## Stay in touch
+## 🤝 Stay in touch
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahdi%20Shivaeifar-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mahdi-shivaeifar-23005b48)
+[![GitHub](https://img.shields.io/badge/GitHub-CodeSpresso--dev-black?style=flat-square&logo=github)](https://github.com/CodeSpresso-dev)
+[![Email](https://img.shields.io/badge/Email-shivaeifar.m%40gmail.com-red?style=flat-square&logo=gmail)](mailto:shivaeifar.m@gmail.com)
 
 ## License
-
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
