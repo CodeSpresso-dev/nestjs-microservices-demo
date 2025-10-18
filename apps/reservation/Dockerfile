@@ -16,7 +16,7 @@ RUN pnpm run build
 FROM node:alpine As production
 
 ARG NODE_ENV=production
-ENV NODE_ENV=@{NODE_ENV}
+ENV NODE_ENV=${NODE_ENV}
 
 WORKDIR /usr/src/app
 

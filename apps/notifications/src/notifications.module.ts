@@ -1,0 +1,29 @@
+import { Module } from '@nestjs/common';
+import { NotificationsController } from './notifications.controller';
+import { NotificationsService } from './notifications.service';
+import { ConfigModule } from '@nestjs/config';
+import * as Joi from 'joi';
+import { NotificationsEnvKeys } from './notifications-env-keys.enum';
+import { LoggerModule } from '@app/common';
+
+@Module({
+  imports: [
+    ConfigModule.forRoot({
+      isGlobal: true,
+      envFilePath: './apps/notifications/.env',
+      validationSchema: Joi.object({
+        [NotificationsEnvKeys.PORT]: Joi.number().required(),
+        [NotificationsEnvKeys.GOOGLE_OAUTH_CLIENT_ID]: Joi.string().required(),
+        [NotificationsEnvKeys.GOOGLE_OAUTH_CLIENT_SECRET]:
+          Joi.string().required(),
+        [NotificationsEnvKeys.GOOGLE_OAUTH_REFRESH_TOKEN]:
+          Joi.string().required(),
+        [NotificationsEnvKeys.SMTP_USER]: Joi.string().required(),
+      }),
+    }),
+    LoggerModule,
+  ],
+  controllers: [NotificationsController],
+  providers: [NotificationsService],
+})
+export class NotificationsModule {}

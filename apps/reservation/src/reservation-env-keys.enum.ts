@@ -1,0 +1,8 @@
+export enum ReservationEnvKeys {
+  MONGODB_URI = 'MONGODB_URI',
+  PORT = 'PORT',
+  AUTH_HOST = 'AUTH_HOST',
+  AUTH_PORT = 'AUTH_PORT',
+  PAYMENT_HOST = 'PAYMENT_HOST',
+  PAYMENT_PORT = 'PAYMENT_PORT',
+}

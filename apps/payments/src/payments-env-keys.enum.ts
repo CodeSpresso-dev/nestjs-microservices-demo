@@ -1,0 +1,5 @@
+export enum PaymentsEnvKeys {
+  STRIPE_SECRET_KEY = 'STRIPE_SECRET_KEY',
+  PORT = 'PORT',
+  NOTIFICATIONS_PORT = 'NOTIFICATIONS_PORT',
+}
